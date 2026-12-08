@@ -57,6 +57,12 @@ button {
   text-decoration: none;
 }
 
+.header-text {
+  margin-top: 3px;
+  font-size: 1rem;
+  letter-spacing: 2px;
+}
+
 .contents {
   width: 100%;
   max-width: 750px;
@@ -231,4 +237,84 @@ button {
 
 .footer-copy small {
   font-size: inherit;
+}
+
+.glyph-table {
+  margin: auto;
+  border-collapse: collapse;
+}
+
+.glyph-table tr + tr {
+  border-top: 1px dashed var(--color-main);
+}
+
+.glyph-table tr {
+  transition: color 0.2s, background-color 0.2s;
+}
+
+.glyph-table tr:hover {
+  color: var(--color-base);
+  background-color: var(--color-main);
+}
+
+.glyph-table td {
+  width: 120px;
+  padding: 15px 0;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.glyph-table td:first-child {
+  position: relative;
+  font-size: 1.8rem;
+}
+
+.glyph-table td:first-child::before {
+  content: '';
+  position: absolute;
+  inset: 0 -4px 0 auto;
+  width: 8px;
+  height: 1px;
+  margin: auto;
+  background-color: var(--color-text);
+  transition: background-color 0.2s;
+}
+
+.glyph-table tr:hover td:first-child::before {
+  background-color: var(--color-base);
+}
+
+.glyph-table td:last-child {
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+
+.quote {
+  margin-top: 2em;
+}
+
+.notes {
+  padding: 0;
+  list-style: none;
+}
+
+.notes li {
+  padding-left: 1em;
+  text-indent: -1em;
+}
+
+.notes li + li {
+  margin-top: 5px;
+}
+
+.notes li::before {
+  content: '・';
+}
+
+.story p + p {
+  margin-top: 16px;
+}
+
+.error-title {
+  font: inherit;
 }

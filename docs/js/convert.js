@@ -1,6 +1,6 @@
-import jaconv from './vendor/jaconv.mjs'
+import jaconv from './vendor/jaconv.js'
 
-// src/composables/useHieroglyphs.ts と同じ A–Z の対応表
+// table/index.html の A–Z と同じ対応表。テストで一致を確認する。
 const hieroglyphs = {
   A: '𓄿',
   B: '𓃀',
